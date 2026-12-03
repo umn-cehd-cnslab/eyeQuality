@@ -33,3 +33,5 @@ vignettes/*.pdf
 .Renviron
 # Mac Hidden Files
 .DS_Store
+# VScode
+*.code-workspace
